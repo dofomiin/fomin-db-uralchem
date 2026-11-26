@@ -161,6 +161,17 @@ BEGIN
                 v_year, v_volume,
                 'Высокий', NOW()
             );
+
+        ELSE INSERT INTO waste_alerts (
+                waste_record_id, site_id,
+                report_year, generated_volume,
+                alert_level, created_at
+            )
+            VALUES (
+                v_record_id, v_site_id,
+                v_year, v_volume,
+                'Средний', NOW()
+            );
         END IF;
     END LOOP;
 
