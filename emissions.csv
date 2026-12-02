@@ -1,0 +1,56 @@
+site_id,site_name,report_year,ghg_indicator_type_id,indicator_name,emissions_tco2e,data_origin,report_date_text
+1,Azot,2021,1,Scope 1,,intentional_null,31.12.2021
+1,Azot,2021,2,Scope 2,118000,synthetic_generated,31.12.2021
+1,Azot,2022,1,Scope 1,2886000,synthetic_outlier,31.12.2022
+1,Azot,2022,2,Scope 2,113500,synthetic_generated,31.12.2022
+1,Azot,2023,1,Scope 1,275000,previous_educational,31.12.2023
+1,Azot,2023,2,Scope 2,105000,previous_educational,31.12.2023
+1,Azot,2024,1,Scope 1,262000,previous_educational,31.12.2024
+1,Azot,2024,2,Scope 2,100000,previous_educational,31.12.2024
+1,Azot,2025,1,Scope 1,250000,previous_educational,31.12.2025
+1,Azot,2025,2,Scope 2,95000,previous_educational,31.12.2025
+2,PMU,2021,1,Scope 1,265000,synthetic_generated,31.12.2021
+2,PMU,2021,2,Scope 2,,intentional_null,31.12.2021
+2,PMU,2022,1,Scope 1,,intentional_null,31.12.2022
+2,PMU,2022,2,Scope 2,101000,synthetic_generated,31.12.2022
+2,PMU,2023,1,Scope 1,232000,previous_educational,31.12.2023
+2,PMU,2023,2,Scope 2,91000,previous_educational,31.12.2023
+2,PMU,2024,1,Scope 1,221000,previous_educational,31.12.2024
+2,PMU,2024,2,Scope 2,870000,synthetic_outlier,31.12.2024
+2,PMU,2025,1,Scope 1,210000,previous_educational,31.12.2025
+2,PMU,2025,2,Scope 2,82000,previous_educational,31.12.2025
+3,KCKK,2021,1,Scope 1,,intentional_null,31.12.2021
+3,KCKK,2021,2,Scope 2,88000,synthetic_generated,31.12.2021
+3,KCKK,2022,1,Scope 1,211600,synthetic_generated,31.12.2022
+3,KCKK,2022,2,Scope 2,,intentional_null,31.12.2022
+3,KCKK,2023,1,Scope 1,195000,previous_educational,31.12.2023
+3,KCKK,2023,2,Scope 2,,intentional_null,31.12.2023
+3,KCKK,2024,1,Scope 1,185000,previous_educational,31.12.2024
+3,KCKK,2024,2,Scope 2,79600,synthetic_generated,31.12.2024
+3,KCKK,2025,1,Scope 1,177000,previous_educational,31.12.2025
+3,KCKK,2025,2,Scope 2,78300,synthetic_generated,31.12.2025
+4,VMU,2021,1,Scope 1,174000,synthetic_generated,31.12.2021
+4,VMU,2021,2,Scope 2,,intentional_null,31.12.2021
+4,VMU,2022,1,Scope 1,167400,synthetic_generated,31.12.2022
+4,VMU,2022,2,Scope 2,64500,synthetic_generated,31.12.2022
+4,VMU,2023,1,Scope 1,155000,previous_educational,31.12.2023
+4,VMU,2023,2,Scope 2,,intentional_null,31.12.2023
+4,VMU,2024,1,Scope 1,148000,previous_educational,31.12.2024
+4,VMU,2024,2,Scope 2,60600,synthetic_generated,31.12.2024
+4,VMU,2025,1,Scope 1,141000,previous_educational,31.12.2025
+4,VMU,2025,2,Scope 2,59600,synthetic_generated,31.12.2025
+5,GEO NPK,2021,1,Scope 1,138000,synthetic_generated,31.12.2021
+5,GEO NPK,2021,2,Scope 2,50000,synthetic_generated,31.12.2021
+5,GEO NPK,2022,1,Scope 1,132800,synthetic_generated,31.12.2022
+5,GEO NPK,2022,2,Scope 2,,intentional_null,31.12.2022
+5,GEO NPK,2023,1,Scope 1,118000,previous_educational,31.12.2023
+5,GEO NPK,2023,2,Scope 2,,intentional_null,31.12.2023
+5,GEO NPK,2024,1,Scope 1,112000,previous_educational,31.12.2024
+5,GEO NPK,2024,2,Scope 2,45200,synthetic_generated,31.12.2024
+5,GEO NPK,2025,1,Scope 1,107000,previous_educational,31.12.2025
+5,GEO NPK,2025,2,Scope 2,"44 500,00",localized_number,31.12.2025
+1,Azot,2021,2,Scope 2,118000,synthetic_generated,31.12.2021
+2,pmu ,2021,2,Scope 2,,intentional_null,31.12.2021
+3,kckk,2024,1,scope 1,185000,previous_educational,31.12.2024
+4,VMU ,2025,1,Scope 1,141000,previous_educational,31.12.2025
+5,geo npk,2023,1,Scope 1,118000,previous_educational,31.12.2023
